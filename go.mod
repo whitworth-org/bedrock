@@ -3,10 +3,10 @@ module github.com/whitworth-org/bedrock
 go 1.27.4
 
 require (
-	github.com/miekg/dns v1.1.73
-	github.com/quic-go/quic-go v0.65.0
+	github.com/miekg/dns v1.1.74
+	github.com/quic-go/quic-go v0.66.0
 	golang.org/x/crypto v0.59.0
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 )
 
 require (
