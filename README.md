@@ -10,7 +10,7 @@ A single-binary CLI auditor for DNS, DNSSEC, Email (incl. BIMI), and Web / TLS. 
 
 ## Install
 
-Requires **Go 1.27.1** or newer.
+Requires **Go 1.27.5** or newer.
 
 ### Preferred: `go install`
 
@@ -385,8 +385,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
-        with: { go-version: '1.27.1' }
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with: { go-version: '1.27.5' }
       - run: go install github.com/whitworth-org/bedrock@v1.3.0
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
