@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/miekg/dns v1.1.74
-	github.com/quic-go/quic-go v0.66.0
+	github.com/quic-go/quic-go v0.67.0
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 )
